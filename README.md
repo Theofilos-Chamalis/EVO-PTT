@@ -44,14 +44,16 @@ or get **full source** with the [€2,800 Enterprise License](https://evoptt.com
 
 | Capability | What you get |
 |---|---|
-| **Live Dispatch Console** | See who is online, talking, and where; move / mute / remove users; manage channels remotely |
-| **SOS & automated alerts** | One-press SOS with GPS position, acknowledged from the console; low-battery and stale-GPS warnings |
+| **Live Dispatch Console** | See who is online, talking, and where; move / mute / remove users; manage channels remotely; send text messages to one person, a channel or everyone online |
+| **SOS & automated alerts** | One-press SOS with GPS position and a siren on every dashboard page, acknowledged in one click; optional Hold to Send (1, 2 or 3 s) against accidental SOS; low-battery and stale-GPS warnings |
 | **Chat, photos & short videos** | Channel chat in the app, with photos and short videos shared next to voice |
+| **Replay** | Replay the last 20 voice messages you heard, right in the app |
+| **Secure sign-in** | Argon2id-hashed passwords and renewable session tokens: no password is stored on the phone |
 | **Voice recordings & media library** | Optional push-to-talk recordings plus every shared photo and video, replayed and downloaded from the browser (10-day retention by default) |
 | **Event audit trail** | Filterable history of voice, telemetry, and control events — CSV export in one click |
 | **Per-company Docker isolation** | Every customer runs in its own container with encrypted voice & data |
 | **Hardware PTT buttons** | Native support on rugged devices (Sonim, RugGear, Inrico, Hytera, Talkpod, F22/F22+/F25, and more) |
-| **Network-resilient voice** | Works across 2G/EDGE through 5G and Wi‑Fi; auto-reconnect; background / screen-off operation |
+| **Network-resilient voice** | Wideband Opus voice across 2G/EDGE through 5G and Wi‑Fi; auto-reconnect; background / screen-off operation |
 | **No vendor lock-in path** | Buy the source, white-label, and self-host whenever you want; resell it with the Partner License |
 
 How much data it uses (about 7 MB per hour of speech): see the [push-to-talk data usage guide](https://evoptt.com/guides/push-to-talk-data-usage).
@@ -162,8 +164,12 @@ No recurring fees · no per-user costs · unlimited users · multiple fully isol
 
 Rated **4+** by 51 users on Google Play. Android 7.0 and newer.
 
-**No Google Play services?** On PoC radios, Huawei phones and other devices without them, install the APK
-from us: voice, chat, SOS and location all keep working, and only the in-app map tab is hidden.
+**Direct APK:** download the latest universal APK (currently **v10.5.0**) from
+[GitHub Releases](https://github.com/Theofilos-Chamalis/EVO-PTT/releases/latest). It is signed with the same key
+as the Google Play build, so it installs over a Google Play install and the other way round.
+
+**No Google Play services?** On PoC radios, Huawei phones and other devices without them, install the APK:
+voice, chat, SOS and location all keep working, and only the in-app map tab is hidden.
 See [devices without Google Play](https://evoptt.com/devices/without-google-play).
 
 ---
