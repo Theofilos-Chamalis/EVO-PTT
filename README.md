@@ -125,9 +125,7 @@ No recurring fees · no per-user costs · unlimited users · a separate voice se
 | License | Price | For | Includes |
 |---|---|---|---|
 | **Enterprise** | **€2,800** once | Your own organization and the companies you own or control | Full source code (Android + web + backend), complete technical documentation, rebranding, self-hosting on your infrastructure or on-prem, free installation, onboarding and setup support |
-| **Partner** | **€5,500** once | Your clients: resale, hosting or SaaS | Everything in Enterprise, plus the right to **resell** EVO PTT, **host it for clients** or **offer it as a subscription** under your brand, and **redistribute** the app and code. Unlimited clients, no royalties |
-
-**Need to serve clients later?** Upgrade from Enterprise to Partner at any time and pay only the price difference, currently **€2,700**. Just do it before your first client starts.
+| **Partner** | **€5,500** once | Your clients: resale, hosting or SaaS | Everything in Enterprise, plus the right to **resell** EVO PTT, **host it for clients** or **offer it as a subscription** under your brand, and **redistribute** the app and code. Unlimited clients, no royalties. Upgrade from Enterprise anytime and pay only the difference |
 
 **Updates & support** (optional yearly add-on, from day one): **€560/yr** with Enterprise, **€1,100/yr** with Partner — new versions, security fixes, the yearly Android updates Google Play requires, help installing updates and email support. Custom features are quoted separately.
 
