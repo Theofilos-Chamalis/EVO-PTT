@@ -36,7 +36,7 @@ Android client foundation** used in the history of EVO PTT. It is here so evalua
 inspect architecture and heritage. The **current product** (Android app, web dashboard,
 API, voice servers) ships commercially — try the [live demo](https://evoptt.com/login/manager)
 or get **full source** with the [€2,800 Enterprise License](https://evoptt.com/pricing)
-(or the €5,500 Partner License to resell it).
+(or the €5,500 Partner License to offer it to your clients).
 
 ---
 
@@ -54,7 +54,7 @@ or get **full source** with the [€2,800 Enterprise License](https://evoptt.com
 | **Per-company Docker isolation** | Every customer runs in its own container with encrypted voice & data |
 | **Hardware PTT buttons** | Native support on rugged devices (Sonim, RugGear, Inrico, Hytera, Talkpod, F22/F22+/F25, and more) |
 | **Network-resilient voice** | Wideband Opus voice across 2G/EDGE through 5G and Wi‑Fi; auto-reconnect; background / screen-off operation |
-| **No vendor lock-in path** | Buy the source, [white-label](https://evoptt.com/white-label-push-to-talk), and [self-host](https://evoptt.com/self-hosted-ptt-server) whenever you want; resell it with the Partner License |
+| **No vendor lock-in path** | Buy the source, [white-label](https://evoptt.com/white-label-push-to-talk), and [self-host](https://evoptt.com/self-hosted-ptt-server) whenever you want; offer it to your clients with the Partner License |
 
 How much data it uses (about 7 MB per hour of speech): see the [push-to-talk data usage guide](https://evoptt.com/guides/push-to-talk-data-usage).
 
@@ -118,14 +118,16 @@ Branded apps are ready within 3 business days after you send your logo and app n
 Comparing options? See [how much push-to-talk costs](https://evoptt.com/guides/push-to-talk-cost) and
 [EVO PTT vs Zello Work](https://evoptt.com/zello-alternative).
 
-### One-time licenses — own it forever
+### One-time licenses — pay once
 
-No recurring fees · no per-user costs · unlimited users · multiple fully isolated companies, each with its own voice server, managers, and data *(hosted plans cover one company)*.
+No recurring fees · no per-user costs · unlimited users · a separate voice server, managers, and data for each company *(hosted plans cover one company)*.
 
 | License | Price | For | Includes |
 |---|---|---|---|
-| **Enterprise** | **€2,800** once | Your own organization | Full source code (Android + web + backend), complete technical documentation, rebranding, self-hosting on your infrastructure or on-prem, free installation, onboarding and setup support |
-| **Partner** | **€5,500** once | Resellers & integrators | Everything in Enterprise, plus the right to **resell** EVO PTT under your brand, **host it for your clients** and **redistribute** the app and code |
+| **Enterprise** | **€2,800** once | Your own organization and the companies you own or control | Full source code (Android + web + backend), complete technical documentation, rebranding, self-hosting on your infrastructure or on-prem, free installation, onboarding and setup support |
+| **Partner** | **€5,500** once | Your clients: resale, hosting or SaaS | Everything in Enterprise, plus the right to **resell** EVO PTT, **host it for clients** or **offer it as a subscription** under your brand, and **redistribute** the app and code. Unlimited clients, no royalties |
+
+**Need to serve clients later?** Upgrade from Enterprise to Partner at any time and pay only the price difference, currently **€2,700**. Just do it before your first client starts.
 
 **Updates & support** (optional yearly add-on, from day one): **€560/yr** with Enterprise, **€1,100/yr** with Partner — new versions, security fixes, the yearly Android updates Google Play requires, help installing updates and email support. Custom features are quoted separately.
 
@@ -188,9 +190,11 @@ The free demo is a shared sandbox. The Starter plan is a private space for your 
 </details>
 
 <details>
-<summary><b>Enterprise License vs hosted subscription?</b></summary>
+<summary><b>Which license or plan is right for me?</b></summary>
 
-The Enterprise (€2,800) and Partner (€5,500) licenses are one-time purchases with full source, rebranding, self-hosting, and multi-company admin access; only Partner allows reselling. Hosted plans are operated by us, one company per plan: Starter is billed monthly, the other plans every 4 months or yearly.
+- **Enterprise (€2,800 once):** for your own organization and the companies you own or control. Unlimited users, full source code and your own branding, on your own server.
+- **Partner (€5,500 once):** for your clients. Everything in Enterprise, plus the right to resell EVO PTT, host it for clients or offer it as a subscription under your own brand.
+- **Hosted subscription:** we run the servers and updates for you, for one company. Starter is billed monthly, the other plans every 4 months or yearly.
 </details>
 
 <details>
