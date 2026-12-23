@@ -3,13 +3,13 @@
 
 <p align="center">
   Encrypted voice · Live dispatch · GPS & SOS · Docker-isolated servers<br/>
-  Hosted from <b>€165/mo</b> · or own it forever from <b>€2,800</b> (full source)
+  Hosted from <b>€79/mo</b> · or own it forever from <b>€2,800</b> (full source)
 </p>
 
 <p align="center">
   <a href="https://evoptt.com"><b>Website</b></a> ·
   <a href="https://evoptt.com/login/manager"><b>Free public demo</b></a> ·
-  <a href="https://evoptt.com/#trust"><b>Private trial</b></a> ·
+  <a href="https://evoptt.com/pricing"><b>Pricing</b></a> ·
   <a href="https://play.google.com/store/apps/details?id=com.theofilos.chamalis.evoptt"><b>Google Play</b></a>
 </p>
 
@@ -17,7 +17,7 @@
   <a href="https://evoptt.com"><img alt="Website" src="https://img.shields.io/badge/website-evoptt.com-0B5FFF?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-green?style=flat-square"></a>
   <a href="https://play.google.com/store/apps/details?id=com.theofilos.chamalis.evoptt"><img alt="Google Play: rated 4+ by 51 users" src="https://img.shields.io/badge/Google%20Play-4%2B★%20by%2051%20users-34A853?style=flat-square"></a>
-  <a href="https://evoptt.com/pricing"><img alt="Pricing" src="https://img.shields.io/badge/from-%E2%82%AC165%2Fmo-orange?style=flat-square"></a>
+  <a href="https://evoptt.com/pricing"><img alt="Pricing" src="https://img.shields.io/badge/from-%E2%82%AC79%2Fmo-orange?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 EVO PTT turns smartphones and the web into a professional walkie-talkie and dispatch
 system for security, logistics, field ops, and emergency services. It replaces analogue
 radios and consumer PTT apps with a private, encrypted, low-latency platform — hosted by
-us on AWS, or self-hosted under the Enterprise or Partner License.
+us, or self-hosted under the Enterprise or Partner License.
 
 In daily field use since 2017: **150+ companies** on private servers, **12,000+ field users** connected.
 
@@ -54,7 +54,7 @@ or get **full source** with the [€2,800 Enterprise License](https://evoptt.com
 | **Per-company Docker isolation** | Every customer runs in its own container with encrypted voice & data |
 | **Hardware PTT buttons** | Native support on rugged devices (Sonim, RugGear, Inrico, Hytera, Talkpod, F22/F22+/F25, and more) |
 | **Network-resilient voice** | Wideband Opus voice across 2G/EDGE through 5G and Wi‑Fi; auto-reconnect; background / screen-off operation |
-| **No vendor lock-in path** | Buy the source, white-label, and self-host whenever you want; resell it with the Partner License |
+| **No vendor lock-in path** | Buy the source, [white-label](https://evoptt.com/white-label-push-to-talk), and [self-host](https://evoptt.com/self-hosted-ptt-server) whenever you want; resell it with the Partner License |
 
 How much data it uses (about 7 MB per hour of speech): see the [push-to-talk data usage guide](https://evoptt.com/guides/push-to-talk-data-usage).
 
@@ -82,15 +82,15 @@ Shared sandbox (please do not enter sensitive data).
 - 🖥️ **Web Dispatch Console:** [Open the public demo](https://evoptt.com/login/manager)
 - 📱 **Android:** [Get it on Google Play](https://play.google.com/store/apps/details?id=com.theofilos.chamalis.evoptt) → tap **ENTER FREE PUBLIC DEMO**
 
-### Private trial — your own isolated company
+### Starter plan: try it with your own team
 
-A dedicated environment on its own server (not the shared demo), with the app in **your name, logo and colors**.
+A private space for your team only (not the shared demo), with the EVO PTT app from Google Play.
 
-- Minimum **1 month** · cost = **2×** the equivalent hosted rate: **€330** (up to 10 users), **€660** (up to 50), **€1,020** (up to 250)
-- Ready within **3 business days**
-- **100% credited** toward any hosted plan or license if you continue
+- **€79/mo** for 5 users or **€129/mo** for 10, billed monthly, **cancel anytime**
+- Ready **minutes after payment**
+- Dispatch console, GPS, SOS and voice recordings included
 
-→ [Request a private trial](https://evoptt.com/#trust) · or email **info@evoptt.com**
+→ [See the Starter plan](https://evoptt.com/pricing) · or email **info@evoptt.com**
 
 ---
 
@@ -100,18 +100,23 @@ Aligned with [evoptt.com](https://evoptt.com/pricing).
 
 ### Hosted subscription — we operate it for you
 
-**6-month minimum**, billed every 6 months · one company per plan · as many manager accounts as you need.
+One flat price per plan, with no setup fee and no per-user fees · one company per plan · as many manager accounts as you need.
 
-All hosted plans include: private company server, web dashboard, **live Dispatch Console**,
-real-time GPS & SOS, encrypted voice & data, per-company Docker isolation.
+All hosted plans include: your own voice server, web dashboard, **live Dispatch Console**,
+real-time GPS & SOS, voice recordings, encrypted voice & data.
 
-| Plan | Users | Price | Billed every 6 months | Yearly (bank transfer) | Extras |
+| Plan | Users | Price | Billing | Yearly (bank transfer) | Extras |
 |---|---|---|---|---|---|
-| **Team** | up to 10 | **€165**/mo | €990 | **€1,800**/yr (€150/mo) | Standard email support, one-time setup assistance |
-| **Business** ⭐ most popular | up to 50 | **€330**/mo | €1,980 | **€3,600**/yr (€300/mo) | Free installation, custom rebranding, priority email support |
-| **Scale** | up to 250 | **€510**/mo | €3,060 | **€5,400**/yr (€450/mo) | Free installation & rebranding, dedicated onboarding, priority support (8×5) |
+| **Starter** | 5 or 10 | **€79**/mo or **€129**/mo | Monthly, cancel anytime | n/a | EVO PTT app from Google Play, email support |
+| **Team** | up to 20 | **€165**/mo | €660 every 4 months | **€1,800**/yr (€150/mo) | App with your brand, initial setup assistance |
+| **Business** ⭐ most popular | up to 50 | **€330**/mo | €1,320 every 4 months | **€3,600**/yr (€300/mo) | Everything in Team, custom PTT key support, replies within 1 business day |
+| **Scale** | up to 250 | **€510**/mo | €2,040 every 4 months | **€5,400**/yr (€450/mo) | Everything in Business, private server near you, custom features support, priority support 7 days a week |
 
-Yearly prepaid saves up to **~12%**.
+Hosted plans run in Germany. A **private server near you** is +€39/mo on Team, +€49/mo on Business and included in Scale.
+Branded apps are ready within 3 business days after you send your logo and app name. Paying yearly saves up to **12%**.
+
+Comparing options? See [how much push-to-talk costs](https://evoptt.com/guides/push-to-talk-cost) and
+[EVO PTT vs Zello Work](https://evoptt.com/zello-alternative).
 
 ### One-time licenses — own it forever
 
@@ -164,7 +169,7 @@ No recurring fees · no per-user costs · unlimited users · multiple fully isol
 
 Rated **4+** by 51 users on Google Play. Android 7.0 and newer.
 
-**Direct APK:** download the latest universal APK (currently **v10.5.0**) from
+**Direct APK:** download the latest universal APK (currently **v10.6.1**) from
 [GitHub Releases](https://github.com/Theofilos-Chamalis/EVO-PTT/releases/latest). It is signed with the same key
 as the Google Play build, so it installs over a Google Play install and the other way round.
 
@@ -177,15 +182,15 @@ See [devices without Google Play](https://evoptt.com/devices/without-google-play
 ## FAQ (short)
 
 <details>
-<summary><b>Public demo vs private trial?</b></summary>
+<summary><b>Public demo vs Starter plan?</b></summary>
 
-The free demo is a shared sandbox. A private trial is a dedicated company on its own server, with the app in your name, logo and colors, so you can evaluate with your real team.
+The free demo is a shared sandbox. The Starter plan is a private space for your own team of 5 or 10 users, from €79 a month, cancel anytime. For an app with your brand, choose Team, Business or Scale.
 </details>
 
 <details>
 <summary><b>Enterprise License vs hosted subscription?</b></summary>
 
-The Enterprise (€2,800) and Partner (€5,500) licenses are one-time purchases with full source, rebranding, self-hosting, and multi-company admin access; only Partner allows reselling. Hosted plans are operated by us, one company per plan, with a 6-month minimum.
+The Enterprise (€2,800) and Partner (€5,500) licenses are one-time purchases with full source, rebranding, self-hosting, and multi-company admin access; only Partner allows reselling. Hosted plans are operated by us, one company per plan: Starter is billed monthly, the other plans every 4 months or yearly.
 </details>
 
 <details>
@@ -202,7 +207,7 @@ The mobile app is Android-only today. The web dashboard (including Dispatch) wor
 |---|---|
 | Website | [evoptt.com](https://evoptt.com) |
 | Company | [Evolvium Solutions](https://evolvium.evoptt.com/) |
-| Sales & trials | [info@evoptt.com](mailto:info@evoptt.com) |
+| Sales | [info@evoptt.com](mailto:info@evoptt.com) |
 | This repo | [github.com/Theofilos-Chamalis/EVO-PTT](https://github.com/Theofilos-Chamalis/EVO-PTT) |
 
 ---
