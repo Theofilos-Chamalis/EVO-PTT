@@ -169,7 +169,7 @@ No recurring fees · no per-user costs · unlimited users · a separate voice se
 
 Rated **4+** by 51 users on Google Play. Android 7.0 and newer.
 
-**Direct APK:** download the latest universal APK (currently **v10.6.1**) from
+**Direct APK:** download the latest universal APK (currently **v10.8.2**) from
 [GitHub Releases](https://github.com/Theofilos-Chamalis/EVO-PTT/releases/latest). It is signed with the same key
 as the Google Play build, so it installs over a Google Play install and the other way round.
 
